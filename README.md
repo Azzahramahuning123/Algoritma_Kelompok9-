@@ -88,34 +88,6 @@ RM-0005 | ...
 RM-0006 | Budi Santoso
 ```
 
-> Sesuaikan contoh output di atas dengan hasil program yang sebenarnya.
-
----
-
-## 🚀 Cara Menjalankan
-
-```bash
-# 1. Clone repository
-git clone https://github.com/<username>/<nama-repository>.git
-
-# 2. Masuk ke folder project
-cd <nama-repository>
-
-# 3. Jalankan program
-# (sesuaikan dengan bahasa pemrograman yang digunakan)
-```
-
----
-
-## 📁 Struktur Repository
-
-```
-.
-├── README.md
-└── <file-program>
-```
-
----
 
 ## 📝 Lisensi
 
